@@ -19,7 +19,7 @@ AUDIT_KEY_FILE = DATA_DIR / "audit_key.json"
 
 TOTAL_EVENTS = 20_000
 CI_EVENTS = 400
-CI_ACCOUNT = "tbf-ci-deployer@tbf-bootstrap.iam.gserviceaccount.com"
+CI_ACCOUNT = "tbf-ci-deployer@tbf-bootstrap-5316.iam.gserviceaccount.com"
 START = datetime(2026, 8, 1)
 END = datetime(2026, 11, 25)
 LEAVER_EVENTS = 3
