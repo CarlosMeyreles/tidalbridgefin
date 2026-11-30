@@ -1,0 +1,28 @@
+name: wif-test
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/wif-test.yml"
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  who-am-i:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Sign in to Google Cloud with no keys
+        uses: google-github-actions/auth@v3
+        with:
+          workload_identity_provider: "projects/77371078882/locations/global/workloadIdentityPools/tbf-github-pool/providers/github-oidc"
+          service_account: "tbf-ci-deployer@tbf-bootstrap-5316.iam.gserviceaccount.com"
+
+      - name: Show which identity we are
+        run: gcloud auth list
