@@ -1,0 +1,61 @@
+{
+  "patterns": [
+    {
+      "pattern_id": "FRD01",
+      "type": "card_testing",
+      "customer_id": "C01162",
+      "transaction_ids": [
+        "T041204",
+        "T041205",
+        "T041207",
+        "T041208",
+        "T041210",
+        "T041212",
+        "T041213",
+        "T041214",
+        "T041216",
+        "T041217",
+        "T041218",
+        "T041220",
+        "T041221",
+        "T041223",
+        "T041224",
+        "T041225",
+        "T041226",
+        "T041227",
+        "T041228",
+        "T041229",
+        "T041230",
+        "T041231",
+        "T041232",
+        "T041233",
+        "T041235"
+      ],
+      "evidence": "25 tiny online purchases within about 10 minutes"
+    },
+    {
+      "pattern_id": "FRD02",
+      "type": "structuring",
+      "customer_id": "C02042",
+      "transaction_ids": [
+        "T083144",
+        "T083506",
+        "T083924",
+        "T084389",
+        "T084938",
+        "T085246"
+      ],
+      "evidence": "6 transfers between 9,500 and 9,900 over about 3 days"
+    },
+    {
+      "pattern_id": "FRD03",
+      "type": "impossible_travel",
+      "customer_id": "C01220",
+      "transaction_ids": [
+        "T013108",
+        "T013123"
+      ],
+      "evidence": "US purchase, then a large purchase abroad 30 minutes later"
+    }
+  ]
+}

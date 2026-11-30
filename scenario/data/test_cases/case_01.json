@@ -1,0 +1,34 @@
+{
+  "case_id": "case_01",
+  "review_date": "2026-11-25",
+  "employee": {
+    "employee_id": "E0246",
+    "email": "timothy.martinez@tidalbridgefin.com",
+    "department": "Customer Support",
+    "hire_date": "2024-06-09",
+    "status": "active",
+    "employment_type": "employee",
+    "contract_end_date": ""
+  },
+  "memberships": [
+    {
+      "group": "grp-support",
+      "granted_date": "2024-06-09",
+      "last_used_date": ""
+    },
+    {
+      "group": "grp-nonprod-admin",
+      "granted_date": "2024-11-15",
+      "last_used_date": "2025-03-27"
+    }
+  ],
+  "hr_events": [
+    {
+      "event_type": "leave",
+      "event_date": "2026-10-21",
+      "from_department": "Customer Support",
+      "to_department": ""
+    }
+  ],
+  "notes": "Routine quarterly access review."
+}

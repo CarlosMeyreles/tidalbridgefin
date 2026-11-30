@@ -1,0 +1,23 @@
+{
+  "case_id": "case_06",
+  "review_date": "2026-11-25",
+  "employee": {
+    "employee_id": "E0017",
+    "email": "david.craig@tidalbridgefin.com",
+    "department": "Engineering",
+    "hire_date": "2025-10-21",
+    "status": "active",
+    "employment_type": "employee",
+    "contract_end_date": ""
+  },
+  "memberships": [],
+  "hr_events": [
+    {
+      "event_type": "leave",
+      "event_date": "2026-11-10",
+      "from_department": "Engineering",
+      "to_department": ""
+    }
+  ],
+  "notes": "Routine quarterly access review."
+}

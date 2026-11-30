@@ -1,0 +1,34 @@
+{
+  "case_id": "case_05",
+  "review_date": "2026-11-25",
+  "employee": {
+    "employee_id": "E0241",
+    "email": "brittany.vance@tidalbridgefin.com",
+    "department": "Product and Design",
+    "hire_date": "2020-05-31",
+    "status": "active",
+    "employment_type": "employee",
+    "contract_end_date": ""
+  },
+  "memberships": [
+    {
+      "group": "grp-support",
+      "granted_date": "2020-05-31",
+      "last_used_date": ""
+    },
+    {
+      "group": "grp-product-design",
+      "granted_date": "2026-11-04",
+      "last_used_date": ""
+    }
+  ],
+  "hr_events": [
+    {
+      "event_type": "move",
+      "event_date": "2026-11-04",
+      "from_department": "Customer Support",
+      "to_department": "Product and Design"
+    }
+  ],
+  "notes": "Routine quarterly access review."
+}

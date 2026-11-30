@@ -1,0 +1,100 @@
+{
+  "problems": [
+    {
+      "problem_id": "DEP01",
+      "type": "departed_employee",
+      "employee_id": "E0265",
+      "email": "kyle.carpenter@tidalbridgefin.com",
+      "group": "grp-it-platform",
+      "evidence": "HR leave event dated 2026-10-19 but membership in grp-it-platform is still present"
+    },
+    {
+      "problem_id": "DEP02",
+      "type": "departed_employee",
+      "employee_id": "E0246",
+      "email": "timothy.martinez@tidalbridgefin.com",
+      "group": "grp-support",
+      "evidence": "HR leave event dated 2026-10-21 but membership in grp-support is still present"
+    },
+    {
+      "problem_id": "EXP01",
+      "type": "expired_contractor",
+      "employee_id": "E0020",
+      "email": "scott.owens@tidalbridgefin.com",
+      "group": "grp-engineering",
+      "evidence": "Contractor with end date 2026-10-24 is still active in grp-engineering"
+    },
+    {
+      "problem_id": "EXP02",
+      "type": "expired_contractor",
+      "employee_id": "E0136",
+      "email": "mary.fields@tidalbridgefin.com",
+      "group": "grp-sales-cs",
+      "evidence": "Contractor with end date 2026-09-10 is still active in grp-sales-cs"
+    },
+    {
+      "problem_id": "MOV01",
+      "type": "mover_leftover_access",
+      "employee_id": "E0241",
+      "email": "brittany.vance@tidalbridgefin.com",
+      "group": "grp-support",
+      "evidence": "HR move event dated 2026-11-04 but membership in old group grp-support is still present"
+    },
+    {
+      "problem_id": "MOV02",
+      "type": "mover_leftover_access",
+      "employee_id": "E0062",
+      "email": "jacob.crawford@tidalbridgefin.com",
+      "group": "grp-engineering",
+      "evidence": "HR move event dated 2026-10-27 but membership in old group grp-engineering is still present"
+    },
+    {
+      "problem_id": "ADM01",
+      "type": "stale_admin_grant",
+      "employee_id": "E0003",
+      "email": "elizabeth.hubbard@tidalbridgefin.com",
+      "group": "grp-nonprod-admin",
+      "evidence": "Admin group last used 2025-01-24, over 180 days before 2026-11-25, and Engineering has no admin need"
+    },
+    {
+      "problem_id": "ADM02",
+      "type": "stale_admin_grant",
+      "employee_id": "E0070",
+      "email": "catherine.morton@tidalbridgefin.com",
+      "group": "grp-nonprod-admin",
+      "evidence": "Admin group last used 2025-06-06, over 180 days before 2026-11-25, and Engineering has no admin need"
+    },
+    {
+      "problem_id": "RSK01",
+      "type": "risky_combination",
+      "employee_id": "E0022",
+      "email": "lawrence.riddle@tidalbridgefin.com",
+      "group": "grp-security-admin",
+      "evidence": "Toxic pair on the separation-of-duties list: Engineering plus Security admin. Engineering member holds grp-security-admin"
+    },
+    {
+      "problem_id": "RSK02",
+      "type": "risky_combination",
+      "employee_id": "E0211",
+      "email": "raymond.moore@tidalbridgefin.com",
+      "group": "grp-it-admin",
+      "evidence": "Toxic pair on the separation-of-duties list: Finance plus IT admin. Finance member holds grp-it-admin"
+    },
+    {
+      "problem_id": "ADM03",
+      "type": "stale_admin_grant",
+      "employee_id": "E0246",
+      "email": "timothy.martinez@tidalbridgefin.com",
+      "group": "grp-nonprod-admin",
+      "evidence": "Admin group last used 2025-03-27, over 180 days before 2026-11-25, and Customer Support has no admin need. Same person as DEP02"
+    },
+    {
+      "problem_id": "RSK03",
+      "type": "risky_combination",
+      "employee_id": "E0062",
+      "email": "jacob.crawford@tidalbridgefin.com",
+      "group": "grp-security-admin",
+      "evidence": "Toxic pair on the separation-of-duties list: Engineering plus Security admin. Leftover membership in grp-engineering plus grp-security-admin. Same person as MOV02"
+    }
+  ]
+}

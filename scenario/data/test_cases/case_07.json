@@ -1,0 +1,29 @@
+{
+  "case_id": "case_07",
+  "review_date": "2026-11-25",
+  "employee": {
+    "employee_id": "E0265",
+    "email": "kyle.carpenter@tidalbridgefin.com",
+    "department": "IT and Platform",
+    "hire_date": "2019-04-04",
+    "status": "active",
+    "employment_type": "employee",
+    "contract_end_date": ""
+  },
+  "memberships": [
+    {
+      "group": "grp-it-platform",
+      "granted_date": "2019-04-04",
+      "last_used_date": ""
+    }
+  ],
+  "hr_events": [
+    {
+      "event_type": "leave",
+      "event_date": "2026-10-19",
+      "from_department": "IT and Platform",
+      "to_department": ""
+    }
+  ],
+  "notes": "Routine quarterly access review."
+}

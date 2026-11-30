@@ -1,0 +1,22 @@
+# Python toolbox and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Big generated data. Rebuild with the seeded scripts in scenario/
+scenario/data/transactions.csv
+scenario/data/audit_logs.jsonl
+
+# Terraform local files and state (state lives in the bucket, never in git)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+
+# Secrets and keys, just in case
+.env
+*.pem
+*.key
+*credentials*.json
+*service-account*.json

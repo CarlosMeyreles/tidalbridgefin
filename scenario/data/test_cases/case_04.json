@@ -1,0 +1,22 @@
+{
+  "case_id": "case_04",
+  "review_date": "2026-11-25",
+  "employee": {
+    "employee_id": "E0020",
+    "email": "scott.owens@tidalbridgefin.com",
+    "department": "Engineering",
+    "hire_date": "2026-01-17",
+    "status": "active",
+    "employment_type": "contractor",
+    "contract_end_date": "2026-10-24"
+  },
+  "memberships": [
+    {
+      "group": "grp-engineering",
+      "granted_date": "2026-01-17",
+      "last_used_date": ""
+    }
+  ],
+  "hr_events": [],
+  "notes": "Routine quarterly access review."
+}

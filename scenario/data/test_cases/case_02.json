@@ -1,0 +1,27 @@
+{
+  "case_id": "case_02",
+  "review_date": "2026-11-25",
+  "employee": {
+    "employee_id": "E0003",
+    "email": "elizabeth.hubbard@tidalbridgefin.com",
+    "department": "Engineering",
+    "hire_date": "2019-01-30",
+    "status": "active",
+    "employment_type": "employee",
+    "contract_end_date": ""
+  },
+  "memberships": [
+    {
+      "group": "grp-engineering",
+      "granted_date": "2019-01-30",
+      "last_used_date": ""
+    },
+    {
+      "group": "grp-nonprod-admin",
+      "granted_date": "2023-07-05",
+      "last_used_date": "2025-01-24"
+    }
+  ],
+  "hr_events": [],
+  "notes": "Routine quarterly access review."
+}

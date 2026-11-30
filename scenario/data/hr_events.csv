@@ -1,0 +1,9 @@
+event_id,employee_id,email,event_type,event_date,from_department,to_department
+H001,E0265,kyle.carpenter@tidalbridgefin.com,leave,2026-10-19,IT and Platform,
+H002,E0246,timothy.martinez@tidalbridgefin.com,leave,2026-10-21,Customer Support,
+H003,E0017,david.craig@tidalbridgefin.com,leave,2026-11-10,Engineering,
+H004,E0044,jessica.bowers@tidalbridgefin.com,leave,2026-10-15,Engineering,
+M001,E0241,brittany.vance@tidalbridgefin.com,move,2026-11-04,Customer Support,Product and Design
+M002,E0062,jacob.crawford@tidalbridgefin.com,move,2026-10-27,Engineering,Product and Design
+M003,E0052,travis.petersen@tidalbridgefin.com,move,2026-11-13,Engineering,Customer Support
+M004,E0008,ariel.oliver@tidalbridgefin.com,move,2026-11-11,Engineering,IT and Platform

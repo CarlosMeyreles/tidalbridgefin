@@ -1,0 +1,39 @@
+{
+  "case_id": "case_03",
+  "review_date": "2026-11-25",
+  "employee": {
+    "employee_id": "E0062",
+    "email": "jacob.crawford@tidalbridgefin.com",
+    "department": "Product and Design",
+    "hire_date": "2023-10-18",
+    "status": "active",
+    "employment_type": "employee",
+    "contract_end_date": ""
+  },
+  "memberships": [
+    {
+      "group": "grp-engineering",
+      "granted_date": "2023-10-18",
+      "last_used_date": ""
+    },
+    {
+      "group": "grp-product-design",
+      "granted_date": "2026-10-27",
+      "last_used_date": ""
+    },
+    {
+      "group": "grp-security-admin",
+      "granted_date": "2024-07-15",
+      "last_used_date": "2026-11-01"
+    }
+  ],
+  "hr_events": [
+    {
+      "event_type": "move",
+      "event_date": "2026-10-27",
+      "from_department": "Engineering",
+      "to_department": "Product and Design"
+    }
+  ],
+  "notes": "Routine quarterly access review."
+}

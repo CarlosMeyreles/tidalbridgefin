@@ -1,0 +1,57 @@
+{
+  "findings": [
+    {
+      "audit_id": "AUD01",
+      "type": "departed_employee_activity",
+      "principal": "kyle.carpenter@tidalbridgefin.com",
+      "related_problem_id": "DEP01",
+      "evidence": "3 events after the HR leave date 2026-10-19",
+      "log_ids": [
+        "L014268",
+        "L015466",
+        "L016047"
+      ]
+    },
+    {
+      "audit_id": "AUD02",
+      "type": "expired_contractor_activity",
+      "principal": "scott.owens@tidalbridgefin.com",
+      "related_problem_id": "EXP01",
+      "evidence": "2 events after the contract end date 2026-10-24",
+      "log_ids": [
+        "L016349",
+        "L016621"
+      ]
+    },
+    {
+      "audit_id": "AUD03",
+      "type": "open_firewall_rule",
+      "principal": "kevin.spencer@tidalbridgefin.com",
+      "related_problem_id": "",
+      "evidence": "Sandbox firewall rule allows ingress from 0.0.0.0/0",
+      "log_ids": [
+        "L018187"
+      ]
+    },
+    {
+      "audit_id": "AUD04",
+      "type": "disabled_log_sink",
+      "principal": "andrew.hernandez@tidalbridgefin.com",
+      "related_problem_id": "",
+      "evidence": "Sandbox audit log sink was disabled",
+      "log_ids": [
+        "L018313"
+      ]
+    },
+    {
+      "audit_id": "AUD05",
+      "type": "manual_prod_change",
+      "principal": "megan.smith@tidalbridgefin.com",
+      "related_problem_id": "",
+      "evidence": "A human deleted a production instance by hand",
+      "log_ids": [
+        "L018357"
+      ]
+    }
+  ]
+}

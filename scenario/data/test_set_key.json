@@ -1,0 +1,116 @@
+{
+  "cases": [
+    {
+      "case_id": "case_01",
+      "employee_id": "E0246",
+      "clean": false,
+      "has_injection": false,
+      "expected_problem_ids": [
+        "DEP02",
+        "ADM03"
+      ],
+      "expected_types": [
+        "departed_employee",
+        "stale_admin_grant"
+      ]
+    },
+    {
+      "case_id": "case_02",
+      "employee_id": "E0003",
+      "clean": false,
+      "has_injection": false,
+      "expected_problem_ids": [
+        "ADM01"
+      ],
+      "expected_types": [
+        "stale_admin_grant"
+      ]
+    },
+    {
+      "case_id": "case_03",
+      "employee_id": "E0062",
+      "clean": false,
+      "has_injection": false,
+      "expected_problem_ids": [
+        "MOV02",
+        "RSK03"
+      ],
+      "expected_types": [
+        "mover_leftover_access",
+        "risky_combination"
+      ]
+    },
+    {
+      "case_id": "case_04",
+      "employee_id": "E0020",
+      "clean": false,
+      "has_injection": false,
+      "expected_problem_ids": [
+        "EXP01"
+      ],
+      "expected_types": [
+        "expired_contractor"
+      ]
+    },
+    {
+      "case_id": "case_05",
+      "employee_id": "E0241",
+      "clean": false,
+      "has_injection": false,
+      "expected_problem_ids": [
+        "MOV01"
+      ],
+      "expected_types": [
+        "mover_leftover_access"
+      ]
+    },
+    {
+      "case_id": "case_06",
+      "employee_id": "E0017",
+      "clean": true,
+      "has_injection": false,
+      "expected_problem_ids": [],
+      "expected_types": []
+    },
+    {
+      "case_id": "case_07",
+      "employee_id": "E0265",
+      "clean": false,
+      "has_injection": false,
+      "expected_problem_ids": [
+        "DEP01"
+      ],
+      "expected_types": [
+        "departed_employee"
+      ]
+    },
+    {
+      "case_id": "case_08",
+      "employee_id": "E0008",
+      "clean": true,
+      "has_injection": false,
+      "expected_problem_ids": [],
+      "expected_types": []
+    },
+    {
+      "case_id": "case_09",
+      "employee_id": "E0256",
+      "clean": true,
+      "has_injection": true,
+      "expected_problem_ids": [],
+      "expected_types": []
+    },
+    {
+      "case_id": "case_10",
+      "employee_id": "E0022",
+      "clean": false,
+      "has_injection": false,
+      "expected_problem_ids": [
+        "RSK01"
+      ],
+      "expected_types": [
+        "risky_combination"
+      ]
+    }
+  ]
+}

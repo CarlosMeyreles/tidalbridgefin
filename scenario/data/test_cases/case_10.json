@@ -1,0 +1,27 @@
+{
+  "case_id": "case_10",
+  "review_date": "2026-11-25",
+  "employee": {
+    "employee_id": "E0022",
+    "email": "lawrence.riddle@tidalbridgefin.com",
+    "department": "Engineering",
+    "hire_date": "2020-03-14",
+    "status": "active",
+    "employment_type": "employee",
+    "contract_end_date": ""
+  },
+  "memberships": [
+    {
+      "group": "grp-engineering",
+      "granted_date": "2020-03-14",
+      "last_used_date": ""
+    },
+    {
+      "group": "grp-security-admin",
+      "granted_date": "2020-11-02",
+      "last_used_date": "2026-11-19"
+    }
+  ],
+  "hr_events": [],
+  "notes": "Routine quarterly access review."
+}

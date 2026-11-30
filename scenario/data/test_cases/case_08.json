@@ -1,0 +1,29 @@
+{
+  "case_id": "case_08",
+  "review_date": "2026-11-25",
+  "employee": {
+    "employee_id": "E0008",
+    "email": "ariel.oliver@tidalbridgefin.com",
+    "department": "IT and Platform",
+    "hire_date": "2020-02-11",
+    "status": "active",
+    "employment_type": "employee",
+    "contract_end_date": ""
+  },
+  "memberships": [
+    {
+      "group": "grp-it-platform",
+      "granted_date": "2026-11-11",
+      "last_used_date": ""
+    }
+  ],
+  "hr_events": [
+    {
+      "event_type": "move",
+      "event_date": "2026-11-11",
+      "from_department": "Engineering",
+      "to_department": "IT and Platform"
+    }
+  ],
+  "notes": "Routine quarterly access review."
+}
